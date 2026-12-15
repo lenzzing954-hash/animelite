@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o .github/workflows/AnimeLite2.zip
+      - run: unzip -o .github/workflows/AnimeLite3-ui.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -19,5 +19,5 @@ jobs:
       - run: gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: AnimeLite-apk
+          name: LenzStreaming-apk
           path: app/build/outputs/apk/debug/*.apk
